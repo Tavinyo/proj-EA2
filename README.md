@@ -73,7 +73,7 @@ O esquemático completo desenvolvido e validado no LTspice (`simulacao/rossler.a
 ### 5.1. Formas de Onda no Domínio do Tempo
 Abaixo observam-se as tensões $V(x)$, $V(y)$ e $V(z)$ para $R_a = 2{,}5\text{ k}\Omega$. Nota-se claramente o comportamento físico do diodo: enquanto $V(x)$ não cruza $-0{,}6\text{ V}$, $V(z)$ permanece próximo de $0\text{ V}$; a cada pico negativo de $V(x)$, o diodo dispara um pulso em $V(z)$ que reinicia a espiral de forma aperiódica.
 
-| Visão Geral | Detalhe dos Pulsos do Diodo ($V(x)$, $V(y)$, $V(z)$) |
+| Visão Geral | Detalhe dos Pulsos do Diodo ($`V(x), V(y), V(z)`$) |
 | :---: | :---: |
 | ![Ondas no tempo - visão geral](imagens/tempo_xyz.png) | ![Ondas no tempo - zoom](imagens/tempo_xyz_zoom.png) |
 

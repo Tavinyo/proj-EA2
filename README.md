@@ -92,7 +92,7 @@ Variando o potenciômetro $R_a$ (reduzindo sua resistência para aumentar o par�
 
 No regime de caos completo, as três projeções ortogonais do espaço de estados evidenciam a geometria dobrada do atrator de Rössler e o disparo exponencial em $V(z)$ para valores negativos de $V(x)$:
 
-| Plano XY ($V(y) \times V(x)$) | Plano XZ ($V(z) \times V(x)$) | Plano YZ ($V(z) \times V(y)$) |
+| Plano XY ($`V(y) \times V(x)`$) | Plano XZ ($`V(z) \times V(x)`$) | Plano YZ ($`V(z) \times V(y)`$) |
 | :---: | :---: | :---: |
 | ![Plano XY](imagens/plano_XY.png) | ![Plano XZ](imagens/plano_XZ.png) | ![Plano YZ](imagens/plano_YZ.png) |
 

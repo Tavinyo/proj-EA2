@@ -26,7 +26,7 @@ Onde:
 $$I_D = I_S\left(e^{\frac{V_D}{n V_T}} - 1\right)$$
 
 ### Como o caos surge no circuito
-1. **Esticamento ($x$-$y$):** Os integradores $A_1$ e $A_2$ formam um oscilador com realimentação positiva controlada por $a$, fazendo a trajetória girar em uma espiral crescente.
+1. **Esticamento ($x\text{-}y$):** Os integradores $A_1$ e $A_2$ formam um oscilador com realimentação positiva controlada por $a$, fazendo a trajetória girar em uma espiral crescente.
 2. **Dobra ($z$ + Diodo):** Enquanto $|V_x| > -0{,}5\text{ V}$, o diodo permanece bloqueado e $V_z \approx 0\text{ V}$. Ao ultrapassar o limiar de condução ($\sim 0{,}6\text{ V}$), o diodo dispara um pulso rápido em $z$, que retorna à entrada de $A_1$ e empurra a trajetória de volta para o centro da espiral.
 3. **Atrator Caótico:** Esse ciclo contínuo de esticar e dobrar impede tanto a saturação nos trilhos de $\pm 9\text{ V}$ quanto a repetição periódica, gerando um sinal aperiódico, limitado e sensível às condições iniciais.
 

@@ -20,7 +20,7 @@ $$
 
 Onde:
 * **$x, y, z$** são as variáveis de estado, representadas fisicamente pelas tensões de saída ($V_x, V_y, V_z$) dos três integradores;
-* **$a$** é o parâmetro de controle (ajustado pelo potenciômetro $R_a$), que governa a expansão da espiral no plano $x$-$y$ e a rota para o caos ($0 < a < 1$);
+* **$a$** é o parâmetro de controle (ajustado pelo potenciômetro $R_a$), que governa a expansão da espiral no plano $x\text{-}y$ e a rota para o caos ($0 < a < 1$);
 * **$b\,e^x$** é o termo não linear implementado pela curva exponencial corrente-tensão (equação de Shockley) de um diodo comum:
 
 $$I_D = I_S\left(e^{\frac{V_D}{n V_T}} - 1\right)$$
